@@ -18,6 +18,9 @@ release.
       connected reviewer).
       Reviewer instructions to paste: "Sign in with review@notedfx.com. No email is sent: enter the 6-digit code
       below on the code screen. Choose 'Read and write' access."
+- [x] App screenshots of the demo account, 2880×1800 PNG, in `plugins/notedfx/assets/screenshots/` (also listed in
+      the Codex manifest): dashboard, prop accounts, a trade, replay, Insights. Made from a local copy of the
+      reviewer account, so they show made-up trades only.
 - [ ] Screenshots of a real conversation (week review, prop-firm check), PNG, at least 1000 px wide.
 - [ ] A short screen recording of connecting and asking two questions (OpenAI requires one for MCP review).
 

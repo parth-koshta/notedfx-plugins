@@ -10,7 +10,16 @@
   "homepage": "https://notedfx.com",
   "repository": "https://github.com/parth-koshta/notedfx-plugins",
   "license": "MIT",
-  "keywords": ["trading", "journal", "trading-journal", "mt5", "metatrader", "prop-firm", "forex", "review"],
+  "keywords": [
+    "trading",
+    "journal",
+    "trading-journal",
+    "mt5",
+    "metatrader",
+    "prop-firm",
+    "forex",
+    "review"
+  ],
   "skills": "./skills/",
   "mcpServers": "./.mcp.json",
   "interface": {
@@ -19,7 +28,10 @@
     "longDescription": "NotedFx is a trading journal that fills itself in from MetaTrader 5. Connect it and ask about your own trading: review the week with R, win rate and rule breaks, see how much room is left on your prop-firm daily and max loss limits, find the sessions, symbols and habits that cost you, debrief a single trade, and write the day's journal or a trade note from what you tell it. It reads and writes your journal only: it can't place, change or close a trade, and it reports your own numbers rather than giving trading advice.",
     "developerName": "NotedFx",
     "category": "Productivity",
-    "capabilities": ["Read", "Write"],
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
     "websiteURL": "https://notedfx.com",
     "supportURL": "https://github.com/parth-koshta/notedfx-plugins/issues",
     "privacyPolicyURL": "https://notedfx.com/privacy",
@@ -34,6 +46,12 @@
     "composerIcon": "./assets/notedfx-small.svg",
     "logo": "./assets/notedfx.png",
     "logoDark": "./assets/notedfx-dark.png",
-    "screenshots": []
+    "screenshots": [
+      "./assets/screenshots/1-dashboard.png",
+      "./assets/screenshots/2-prop-accounts.png",
+      "./assets/screenshots/3-trade.png",
+      "./assets/screenshots/4-replay.png",
+      "./assets/screenshots/5-insights.png"
+    ]
   }
 }
