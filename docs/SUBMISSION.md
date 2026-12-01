@@ -10,9 +10,14 @@ release.
 ## Before either submission
 
 - [ ] The repo is public on GitHub (Claude can validate a private repo but needs it public to list it).
-- [ ] A reviewer account on notedfx.com with sample trades and Pro, that signs in **without an emailed code**: both
-      reviews say reviewers can't use email codes, magic links or MFA. NotedFx sign-in is email-code only today, so
-      this needs a reviewer sign-in path first.
+- [x] A reviewer account that signs in without an emailed code: `review@notedfx.com` with a fixed code (NotedFx
+      `hosted/reviewer.py`, live since 2026-12-01). The code is in `~/.config/notedfx/reviewer-login.txt` on Parth's
+      Mac: paste it only into each portal's private review fields, never into this repo. The account holds made-up
+      trades only. Before each submission, refresh it so "this week" has trades:
+      `ssh deploy@deploy.trademon.pro docker exec notedfx-app-1 logbook-hosted reset-reviewer` (this signs out any
+      connected reviewer).
+      Reviewer instructions to paste: "Sign in with review@notedfx.com. No email is sent: enter the 6-digit code
+      below on the code screen. Choose 'Read and write' access."
 - [ ] Screenshots of a real conversation (week review, prop-firm check), PNG, at least 1000 px wide.
 - [ ] A short screen recording of connecting and asking two questions (OpenAI requires one for MCP review).
 
