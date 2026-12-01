@@ -1,0 +1,17 @@
+{
+  "name": "notedfx",
+  "owner": {
+    "name": "NotedFx",
+    "email": "support@notedfx.com"
+  },
+  "metadata": {
+    "description": "The NotedFx trading-journal plugin for Claude."
+  },
+  "plugins": [
+    {
+      "name": "notedfx",
+      "source": "./plugins/notedfx",
+      "description": "Your NotedFx trading journal in Claude: weekly reviews, prop-firm limits, daily journal and trade debriefs from your synced MT5 history."
+    }
+  ]
+}

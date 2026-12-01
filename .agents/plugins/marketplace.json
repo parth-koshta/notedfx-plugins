@@ -1,0 +1,20 @@
+{
+  "name": "notedfx",
+  "interface": {
+    "displayName": "NotedFx"
+  },
+  "plugins": [
+    {
+      "name": "notedfx",
+      "source": {
+        "source": "local",
+        "path": "./plugins/notedfx"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

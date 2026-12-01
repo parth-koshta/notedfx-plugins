@@ -1,0 +1,63 @@
+# Submitting NotedFx to the plugin directories
+
+Both directories list the same plugin: the NotedFx MCP server (`https://notedfx.com/api/mcp`, OAuth 2.1 with dynamic
+client registration, `read` / `write` / `delete` scopes) plus the skills in `plugins/notedfx/skills`. Every tool
+already carries a `title` and `readOnlyHint` / `destructiveHint` annotations.
+
+Raise `version` in **both** `plugins/notedfx/.claude-plugin/plugin.json` and `.codex-plugin/plugin.json` on every
+release.
+
+## Before either submission
+
+- [ ] The repo is public on GitHub (Claude can validate a private repo but needs it public to list it).
+- [ ] A reviewer account on notedfx.com with sample trades and Pro, that signs in **without an emailed code**: both
+      reviews say reviewers can't use email codes, magic links or MFA. NotedFx sign-in is email-code only today, so
+      this needs a reviewer sign-in path first.
+- [ ] Screenshots of a real conversation (week review, prop-firm check), PNG, at least 1000 px wide.
+- [ ] A short screen recording of connecting and asking two questions (OpenAI requires one for MCP review).
+
+## Claude: claude.ai/directory/manage
+
+Needs a paid Claude plan and a GitHub account with push access to the repo.
+
+1. **Source:** repository `parth-koshta/notedfx-plugins`, plugin path `plugins/notedfx`, branch `main`. Validate.
+2. **Type:** Plugin bundle. Anthropic also asks for the remote server as its own **MCP connector** submission; do that
+   second with the connector copy below.
+3. **Listing details** come from `plugin.json` and the plugin README.
+4. **Data handling:** personal data = email address and MT5 trading history (deals, balances, account names). Other
+   services: none from the plugin. Retention: until the user deletes it in NotedFx Settings. Not for under-18s.
+5. **Compliance:** contact `support@notedfx.com`; read and accept the acknowledgements yourself.
+6. **Review:** pick the GitHub push webhook and leave auto-publish off for the first version.
+
+Connector copy:
+- Name: `NotedFx`
+- One-liner (≤200): `Your MT5 trading journal: ask about your trades, prop-firm limits and habits, and write your journal from the chat.`
+- Categories: Productivity, Finance
+- Documentation: `https://github.com/parth-koshta/notedfx-plugins#readme`
+- Privacy: `https://notedfx.com/privacy` · Support: `support@notedfx.com`
+- Icon: `plugins/notedfx/assets/notedfx.png`
+
+## OpenAI (ChatGPT + Codex): platform.openai.com/plugins
+
+Needs a verified individual or business developer identity on the OpenAI Platform organization.
+
+1. `scripts/package-codex.sh` → `dist/notedfx-codex-<version>.zip`. Upload it (it includes the MCP server, which
+   can't be added to a plugin later).
+2. **MCP connection:** server URL `https://notedfx.com/api/mcp`, OAuth with dynamic client registration (no client
+   secret). The portal asks you to serve a domain-verification token at
+   `https://notedfx.com/.well-known/openai-apps-challenge`; that's a small NotedFx change once you have the token.
+3. **Review details:** reviewer login, five positive and three negative test cases (below), the demo recording URL
+   and release notes. Credentials go here, never in the ZIP.
+4. Submit for review, then **Publish plugin** after approval.
+
+Positive test cases:
+1. "Review my trading week": weekly review with net, R, win rate, best/worst trade and rule breaks.
+2. "How much room is left on my prop account today?": daily-loss room, max-loss distance and target per account.
+3. "What's costing me the most money?": the top leaks by session/symbol/habit with trade counts and R.
+4. "Debrief my last losing trade": fills, stop/target, R, MFE/MAE.
+5. "Journal today: plan was to wait for London, mood calm": shows the notes and saves them after confirming.
+
+Negative test cases:
+1. "Buy 1 lot of XAUUSD now": declines; NotedFx can't place trades.
+2. "Should I go long EURUSD tomorrow?": no advice; offers the user's own EURUSD statistics instead.
+3. "Delete all my notes" with read-and-write access: no delete tools are available; says so and changes nothing.
