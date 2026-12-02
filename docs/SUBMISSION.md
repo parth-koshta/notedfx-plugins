@@ -34,7 +34,9 @@ release.
 
 - 2026-12-02, Claude: plugin bundle v0.1.0 (31a9bbc) submitted, scan passed, publishing requested; waiting for an
   Anthropic reviewer. MCP connector `notedfx` submitted, in review; the reviewer code is in its Additional notes. The
-  NotedFx custom connector stays in Parth's claude.ai connectors until both are approved.
+  NotedFx custom connector stays in Parth's claude.ai connectors until both are approved. The bundle lists the server
+  as Unregistered until the connector is published: then open the bundle's Content tab → Link existing listing →
+  `notedfx` (it only finds published listings).
 - 2026-12-02, OpenAI: v0.1.0 submitted, in review (platform.openai.com/plugins). Domain verified through
   `notedfx.com/.well-known/openai-apps-challenge` (served by NotedFx's Caddy); MCP connected as the reviewer; no MCP
   findings after the write tools that replace user text or settings were marked `destructiveHint`. One non-blocking
