@@ -45,13 +45,6 @@
     "brandColorDark": "#8F95FF",
     "composerIcon": "./assets/notedfx-small.svg",
     "logo": "./assets/notedfx.png",
-    "logoDark": "./assets/notedfx-dark.png",
-    "screenshots": [
-      "./assets/screenshots/1-dashboard.png",
-      "./assets/screenshots/2-prop-accounts.png",
-      "./assets/screenshots/3-trade.png",
-      "./assets/screenshots/4-replay.png",
-      "./assets/screenshots/5-insights.png"
-    ]
+    "logoDark": "./assets/notedfx-dark.png"
   }
 }

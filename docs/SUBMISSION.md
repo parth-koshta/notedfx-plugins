@@ -18,8 +18,8 @@ release.
       reviewer and disconnects every AI app connected to the account, which then has to sign in again).
       Reviewer instructions to paste: "Sign in with review@notedfx.com. No email is sent: enter the 6-digit code
       below on the code screen. Choose 'Read and change' access."
-- [x] App screenshots of the demo account, 2880×1800 PNG, in `plugins/notedfx/assets/screenshots/` (also listed in
-      the Codex manifest): dashboard, prop accounts, a trade, replay, Insights. Made from a local copy of the
+- [x] App screenshots of the demo account, 2880×1800 PNG, in `plugins/notedfx/assets/screenshots/` (OpenAI's
+      portal rejects `interface.screenshots` in the Codex manifest, so they're uploaded there by hand): dashboard, prop accounts, a trade, replay, Insights. Made from a local copy of the
       reviewer account, so they show made-up trades only.
 - [x] Screenshots of a real claude.ai conversation with the NotedFx connector on the reviewer account, 1664 px wide
       PNG, in `plugins/notedfx/assets/conversation/`: a prop-firm limits check (two parts, the trailing floor
