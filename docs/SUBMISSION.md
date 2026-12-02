@@ -9,7 +9,7 @@ release.
 
 ## Before either submission
 
-- [ ] The repo is public on GitHub (Claude can validate a private repo but needs it public to list it).
+- [x] The repo is public on GitHub (Claude can validate a private repo but needs it public to list it).
 - [x] A reviewer account that signs in without an emailed code: `review@notedfx.com` with a fixed code (NotedFx
       `hosted/reviewer.py`, live since 2026-12-01). The code is in `~/.config/notedfx/reviewer-login.txt` on Parth's
       Mac: paste it only into each portal's private review fields, never into this repo. The account holds made-up
@@ -25,7 +25,10 @@ release.
       PNG, in `plugins/notedfx/assets/conversation/`: a prop-firm limits check (two parts, the trailing floor
       included), where the money is made and lost by session and symbol (two parts), and saving the takeaways as a
       notebook note (a write).
-- [ ] A short screen recording of connecting and asking two questions (OpenAI requires one for MCP review).
+- [x] A screen recording (1:43, 1920×1080 MP4, no audio) in `docs/demo/notedfx-demo.mp4`: adding NotedFx as a
+      custom connector in claude.ai, signing in and allowing read-and-change access as the reviewer, then asking
+      "How much room is left on my prop accounts today?" and "What's costing me the most money?". Demo recording URL
+      for the OpenAI portal: `https://github.com/parth-koshta/notedfx-plugins/raw/main/docs/demo/notedfx-demo.mp4`.
 
 ## Claude: claude.ai/directory/manage
 
