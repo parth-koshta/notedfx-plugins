@@ -68,8 +68,10 @@ Needs a verified individual or business developer identity on the OpenAI Platfor
 2. **MCP connection:** server URL `https://notedfx.com/api/mcp`, OAuth with dynamic client registration (no client
    secret). The portal asks you to serve a domain-verification token at
    `https://notedfx.com/.well-known/openai-apps-challenge`; that's a small NotedFx change once you have the token.
-3. **Review details:** reviewer login, five positive and three negative test cases (below), the demo recording URL
-   and release notes. Credentials go here, never in the ZIP.
+3. **Review details:** the five positive and three negative test cases (below), the demo recording URL and the
+   release notes travel in the ZIP, under `extensions["com.openai"].review` and `.publication` in
+   `.codex-plugin/plugin.json`. The reviewer login is entered in the portal (Review information → Reviewer
+   credentials: username review@notedfx.com, the fixed code as the password), never in the ZIP.
 4. Submit for review, then **Publish plugin** after approval.
 
 Positive test cases:

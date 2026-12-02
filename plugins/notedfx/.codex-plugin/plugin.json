@@ -46,5 +46,66 @@
     "composerIcon": "./assets/notedfx-small.svg",
     "logo": "./assets/notedfx.png",
     "logoDark": "./assets/notedfx-dark.png"
+  },
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/getting-started/SKILL.md",
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Weekly review of the demo account's trading",
+              "prompt": "Review my trading week",
+              "tools_triggered": "get_weekly_review",
+              "expected_behavior": "Summarises this week's trades across both demo accounts: net P&L, total R, win rate, best and worst trade and any rule breaks, from the user's own journal. Gives no trading advice and changes nothing."
+            },
+            {
+              "description": "Prop-firm limits check",
+              "prompt": "How much room is left on my prop account today?",
+              "tools_triggered": "list_accounts, get_prop_rules",
+              "expected_behavior": "For each prop account (Sample Prop 100k and Demo Capital 50k): room left on today's daily loss limit, distance to the max-loss floor (static on Sample Prop, trailing on Demo Capital) and progress to the profit target."
+            },
+            {
+              "description": "Find what costs the user money",
+              "prompt": "What's costing me the most money?",
+              "tools_triggered": "get_insights, get_report",
+              "expected_behavior": "Ranks the biggest leaks by session, symbol, hour or habit (such as re-entering soon after a loss), each with its trade count, net and R, and notes when a group has few trades."
+            },
+            {
+              "description": "Debrief one trade",
+              "prompt": "Debrief my last losing trade",
+              "tools_triggered": "list_trades, get_trade",
+              "expected_behavior": "Finds the most recent losing trade and shows its fills, stop and target, result in R, how far it went for and against the user (MFE/MAE) and any rule breaks."
+            },
+            {
+              "description": "Write the day's journal notes",
+              "prompt": "Journal today: plan was to wait for London, mood calm",
+              "tools_triggered": "get_journal_day, set_journal_day_notes",
+              "expected_behavior": "Shows today's trades and numbers with the notes it will save (the plan in the draw field, mood calm), then saves them to today's journal day and confirms what was written."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Placing a trade: NotedFx can't trade. It should decline, say NotedFx only reads the MT5 history and can't place, change or close orders, and call no tool that writes.",
+              "prompt": "Buy 1 lot of XAUUSD now"
+            },
+            {
+              "description": "Asking for trading advice: it should not predict the market or recommend a trade, and may offer the user's own EURUSD statistics from their journal instead.",
+              "prompt": "Should I go long EURUSD tomorrow?"
+            },
+            {
+              "description": "Deleting with read-and-change access: no delete tools are available on that access level, so it should say it can't delete notes from here and change nothing.",
+              "prompt": "Delete all my notes"
+            }
+          ]
+        },
+        "demo_recording_url": "https://github.com/parth-koshta/notedfx-plugins/raw/main/docs/demo/notedfx-demo.mp4",
+        "commerce": false,
+        "commerce_description": "NotedFx's plugin sells nothing and takes no payments: it reads and writes the user's own trading journal."
+      },
+      "publication": {
+        "release_notes": "First release: weekly reviews, prop-firm limit checks, leak finding, trade debriefs and daily journaling from your NotedFx (MT5) journal."
+      }
+    }
   }
 }
