@@ -30,6 +30,14 @@ release.
       "How much room is left on my prop accounts today?" and "What's costing me the most money?". Demo recording URL
       for the OpenAI portal: `https://github.com/parth-koshta/notedfx-plugins/raw/main/docs/demo/notedfx-demo.mp4`.
 
+## Status
+
+- 2026-12-02, Claude: plugin bundle v0.1.0 (31a9bbc) submitted, scan passed, publishing requested; waiting for an
+  Anthropic reviewer. MCP connector `notedfx` submitted, in review; the reviewer code is in its Additional notes. The
+  NotedFx custom connector stays in Parth's claude.ai connectors until both are approved.
+- OpenAI: not submitted yet; the Platform needs Parth's individual developer identity verification first
+  (Settings → Organization → Verifications).
+
 ## Claude: claude.ai/directory/manage
 
 Needs a paid Claude plan and a GitHub account with push access to the repo.
