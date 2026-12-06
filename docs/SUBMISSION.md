@@ -14,7 +14,7 @@ release.
       `hosted/reviewer.py`, live since 2026-12-01). The code is in `~/.config/notedfx/reviewer-login.txt` on Parth's
       Mac: paste it only into each portal's private review fields, never into this repo. The account holds made-up
       trades only. Before each submission, refresh it so "this week" has trades:
-      `ssh deploy@deploy.trademon.pro docker exec notedfx-app-1 logbook-hosted reset-reviewer` (this signs out any
+      `ssh deploy@deploy.trademon.pro /opt/notedfx/deploy/nfx reset-reviewer` (this signs out any
       reviewer and disconnects every AI app connected to the account, which then has to sign in again).
       Reviewer instructions to paste: "Sign in with review@notedfx.com. No email is sent: enter the 6-digit code
       below on the code screen. Choose 'Read and change' access."
@@ -37,6 +37,14 @@ release.
   NotedFx custom connector stays in Parth's claude.ai connectors until both are approved. The bundle lists the server
   as Unregistered until the connector is published: then open the bundle's Content tab → Link existing listing →
   `notedfx` (it only finds published listings).
+- 2026-12-06: Claude's scheduled check picked up 3717025 (only `.codex-plugin/plugin.json` and this guide changed
+  since 31a9bbc) and refused it for "images or fonts that can't be checked", although the images are byte-for-byte
+  those of 31a9bbc. Appeal CASE-C75F7CDE sent. **Don't push to main while it's open:** a push is a new version and
+  closes the appeal. This commit (0.1.1) waits locally until the appeal is decided.
+- 2026-12-06, OpenAI: v0.1.0 came back "Changes required" (1.4, code didn't work). The reviewer had typed
+  review@notefx.com (no "d") on 2026-12-03 20:14Z. v0.1.1 uploaded as a draft: the weekly test case names the week
+  of 23 November 2026, because the demo trades end on 1 December and a reset would sign out Anthropic's reviewer
+  mid-review. The submission note spells the address out; Parth pastes the code, ticks the confirmations and submits.
 - 2026-12-02, OpenAI: v0.1.0 submitted, in review (platform.openai.com/plugins). Domain verified through
   `notedfx.com/.well-known/openai-apps-challenge` (served by NotedFx's Caddy); MCP connected as the reviewer; no MCP
   findings after the write tools that replace user text or settings were marked `destructiveHint`. One non-blocking

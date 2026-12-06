@@ -1,6 +1,6 @@
 {
   "name": "notedfx",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Your NotedFx trading journal: review your week, check your prop-firm limits, journal the day and debrief trades from your synced MT5 history.",
   "author": {
     "name": "NotedFx",
@@ -54,10 +54,10 @@
         "test_cases": {
           "positive": [
             {
-              "description": "Weekly review of the demo account's trading",
-              "prompt": "Review my trading week",
+              "description": "Weekly review of the demo account's trading in a week that has trades",
+              "prompt": "Review my trading week of 23 November 2026",
               "tools_triggered": "get_weekly_review",
-              "expected_behavior": "Summarises this week's trades across both demo accounts: net P&L, total R, win rate, best and worst trade and any rule breaks, from the user's own journal. Gives no trading advice and changes nothing."
+              "expected_behavior": "Reviews ISO week 2026-W48 (23 to 29 November 2026) across both demo accounts: net P&L, total R, win rate, best and worst trade and any rule breaks, from the user's own journal. The demo account's made-up trades run from 21 October to 1 December 2026, so a week after that has no trades. Gives no trading advice and changes nothing."
             },
             {
               "description": "Prop-firm limits check",
