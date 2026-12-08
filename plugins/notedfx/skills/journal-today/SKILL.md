@@ -11,7 +11,8 @@ Help the user write their daily journal from their own words, with the facts fil
 
 1. Pick the day: today unless the user names one. NotedFx days are the MT5 server's trading day (`YYYY-MM-DD`).
 2. Call `get_journal_day` for that day. Show a short recap: each trade (symbol, side, R, net, session) and the day's
-   net and R. Call `get_prop_rules_day` too and mention any rule break or daily-limit use.
+   net and R. Call `get_prop_rules_day` too and mention any rule break or daily-limit use. On the Free plan it answers
+   "… is part of NotedFx Pro": skip it, and take today's daily-limit use from `list_accounts` instead.
 3. If the day already has notes, show them and ask what to change rather than overwriting.
 4. Ask the user, briefly and only for what's missing, about:
    - `draw`: their plan before the session

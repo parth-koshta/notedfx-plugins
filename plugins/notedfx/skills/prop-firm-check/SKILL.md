@@ -14,7 +14,9 @@ Give a clear, numbers-only status of each prop account against the limits the us
 2. Call `get_sync_status`. If an account last synced well before now while the user is trading, warn that the
    numbers may be stale: NotedFx only knows what MT5 has sent.
 3. If the user asks about today or a specific day, also call `get_prop_rules_day` for that day (the day is the MT5
-   server's trading day, `YYYY-MM-DD`). For a recent run of days, call `get_prop_rules`.
+   server's trading day, `YYYY-MM-DD`). For a recent run of days, call `get_prop_rules`. Both are NotedFx Pro: on the
+   Free plan they answer "… is part of NotedFx Pro". Then don't retry; `list_accounts` already has today's room on
+   every limit, which is what this check needs.
 4. Reply with one block per account (skip archived ones unless asked):
    - **Account:** name, firm, phase, balance.
    - **Daily loss:** limit, used today, room left (money and % of limit).

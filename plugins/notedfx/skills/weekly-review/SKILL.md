@@ -15,6 +15,9 @@ Build an honest, short review of one trading week from the user's own NotedFx da
 2. Call `get_weekly_review` for that week. It returns the week's numbers by day, best and worst trades and rule breaks.
 3. For context, call `get_prop_rules` (rule breaks and daily-loss use) and `get_insights` (patterns ranked by impact).
    Use `get_report` with a `group` such as `session` or `symbol` only if it adds something the review lacks.
+   `get_prop_rules` and `get_insights` are NotedFx Pro: on Free they answer "… is part of NotedFx Pro". Then don't
+   retry; take rule breaks from `get_weekly_review` and the costliest pattern from `get_report`, and leave the Pro
+   note out of the review.
 4. Write the review in this order, briefly:
    - **The week in one line:** net P&L, total R, trades, win rate.
    - **By day:** one line per trading day (net, R, trade count). Flag the worst day.

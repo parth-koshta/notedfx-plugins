@@ -9,17 +9,26 @@ Show the user, with their own numbers, which parts of their trading make and los
 
 ## Steps
 
-1. Call `get_insights` for the patterns NotedFx already ranked by impact, each with its evidence.
-2. Call `get_report` (no `group`, or the groups relevant to the question) to see results by session, symbol, side,
-   weekday, hour, rule breaks, hold time and risk size.
+1. Call `get_report` (no `group`, or the groups relevant to the question) to see results by session, symbol, side,
+   weekday, hour, rule breaks, hold time and risk size. Each group's win rate, average R and net against the
+   account's overall numbers is where the leaks show.
+2. Call `get_insights` for the patterns NotedFx already ranked by impact, each with its evidence.
 3. To test a specific idea ("do I lose after a loss?", "is London worse than New York?"), call
    `get_filter_options` for valid values, then `ask_journal` with that filter. It compares matching trades against
-   every other trade.
+   every other trade. On Free, answer from the `get_report` group that holds the idea instead (the London row
+   against the New York row), and say it's a group-level comparison.
 4. Report the top three leaks, worst first. For each: what it is, how many trades, win rate and total R vs the rest,
    and the money it cost. Then one or two things that work well, the same way.
 5. Flag small samples plainly: under about 20 trades, call it a pattern to watch, not a finding.
 6. If the user wants a leak tracked, offer a tag rule: `preview_tag_rule` first to show which trades match, then
-   `create_tag_rule` once they agree. Tagged trades then show the tag and `ask_journal` can filter by it.
+   `create_tag_rule` once they agree. Tagged trades then show the tag and `ask_journal` can filter by it. On Free,
+   offer a daily checklist habit instead (`add_checklist_item`, with the user's wording).
+
+## On the Free plan
+
+`get_insights`, `ask_journal`, `get_filter_options` and the tag-rule tools are NotedFx Pro: on Free they answer
+"… is part of NotedFx Pro". Don't retry them. Build the answer from `get_report` alone, which is enough to name the
+leaks, and say once, briefly, that Pro adds ranked patterns and any-filter comparisons. Don't push the upgrade.
 
 ## Rules
 
