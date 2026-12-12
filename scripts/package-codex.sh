@@ -1,10 +1,13 @@
 #!/bin/sh
-# Build the ZIP to upload at platform.openai.com/plugins: the plugin folder without the Claude-only manifest.
+# Build the ZIP to upload at platform.openai.com/plugins from the Codex plugin folder (zipped as notedfx/).
 set -eu
-cd "$(dirname "$0")/../plugins"
-version=$(python3 -c 'import json; print(json.load(open("notedfx/.codex-plugin/plugin.json"))["version"])')
-mkdir -p ../dist
-out="../dist/notedfx-codex-$version.zip"
+root="$(cd "$(dirname "$0")/.." && pwd)"
+version=$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["version"])' "$root/plugins/notedfx-codex/.codex-plugin/plugin.json")
+tmp=$(mktemp -d)
+cp -R "$root/plugins/notedfx-codex" "$tmp/notedfx"
+mkdir -p "$root/dist"
+out="$root/dist/notedfx-codex-$version.zip"
 rm -f "$out"
-zip -qr "$out" notedfx -x 'notedfx/.claude-plugin/*' -x '*.DS_Store'
+(cd "$tmp" && zip -qr "$out" notedfx -x '*.DS_Store')
+rm -rf "$tmp"
 echo "$out"

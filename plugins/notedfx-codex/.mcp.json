@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "notedfx": {
+      "type": "http",
+      "url": "https://notedfx.com/api/mcp"
+    }
+  }
+}

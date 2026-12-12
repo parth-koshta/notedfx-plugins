@@ -43,6 +43,13 @@ release.
   Claude's `icon` field is gone (Claude Code ignores it, and the listing icon was fixed when the submission was created),
   and the Codex logo is the SVG mark. The PNGs are kept in `docs/listing-images/icons/`. OpenAI's published 0.1.1 keeps
   the PNG logos it was uploaded with.
+- 2026-12-12, Claude: 0.1.2 (f984bb4) cleared the image rule but was refused for a different reason, "Files with
+  commands or web addresses", which closed appeal CASE-C75F7CDE. The rule: no web addresses (bare domains and emails
+  too), install or shell commands, or settings-file names such as the MCP config's in any file of the plugin folder,
+  except link fields (homepage, url) in the manifests. 0.1.3 splits the folders: `plugins/notedfx` is Claude-only (no
+  Codex manifest, no images, no author email, README and getting-started without addresses or commands), and Codex
+  moved unchanged to `plugins/notedfx-codex` (still 0.1.1 with PNG logos; tested with `codex plugin add` from a local
+  marketplace).
 - 2026-12-02, Claude: plugin bundle v0.1.0 (31a9bbc) submitted, scan passed, publishing requested; waiting for an
   Anthropic reviewer. MCP connector `notedfx` submitted, in review; the reviewer code is in its Additional notes. The
   NotedFx custom connector stays in Parth's claude.ai connectors until both are approved. The bundle lists the server
