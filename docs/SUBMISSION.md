@@ -50,6 +50,9 @@ release.
   Codex manifest, no images, no author email, README and getting-started without addresses or commands), and Codex
   moved unchanged to `plugins/notedfx-codex` (still 0.1.1 with PNG logos; tested with `codex plugin add` from a local
   marketplace).
+- 2026-12-12, Claude: 0.1.3 (c1c1425) passed the automated review (policy warnings only) and was PUBLISHED at Parth's
+  request: listed in Claude Code, Cowork and the Claude apps (the directory says listings can take up to an hour to
+  show). 31a9bbc is superseded. The listing icon is still "Waiting for review".
 - 2026-12-02, Claude: plugin bundle v0.1.0 (31a9bbc) submitted, scan passed, publishing requested; waiting for an
   Anthropic reviewer. MCP connector `notedfx` submitted, in review; the reviewer code is in its Additional notes. The
   NotedFx custom connector stays in Parth's claude.ai connectors until both are approved. The bundle lists the server
