@@ -41,6 +41,12 @@ release.
   since 31a9bbc) and refused it for "images or fonts that can't be checked", although the images are byte-for-byte
   those of 31a9bbc. Appeal CASE-C75F7CDE sent. **Don't push to main while it's open:** a push is a new version and
   closes the appeal. This commit (0.1.1) waits locally until the appeal is decided.
+- 2026-12-12, OpenAI: v0.1.1 approved and **published**:
+  https://chatgpt.com/plugins/plugin_asdk_app_6b0fd23653a08191ad695ef3f68c4175. The portal's MCP tab still said
+  "Endpoint unavailable / no scan has finished since this connection" under a "Configured" header, although
+  `https://notedfx.com/api/mcp` answered (401 without a token, resource metadata 200). Check that the tools load in
+  ChatGPT once the listing shows. Claude, the same day: the bundle is still "Needs changes" with CASE-C75F7CDE open and
+  no reply, and the connector has been in review since 2 Dec. The commits after 3717025 stay local.
 - 2026-12-06, OpenAI: v0.1.0 came back "Changes required" (1.4, code didn't work). The reviewer had typed
   review@notefx.com (no "d") on 2026-12-03 20:14Z. v0.1.1 uploaded as a draft: the weekly test case names the week
   of 23 November 2026, because the demo trades end on 1 December and a reset would sign out Anthropic's reviewer
