@@ -44,8 +44,7 @@
     "brandColor": "#4F56E3",
     "brandColorDark": "#8F95FF",
     "composerIcon": "./assets/notedfx-small.svg",
-    "logo": "./assets/notedfx.png",
-    "logoDark": "./assets/notedfx-dark.png"
+    "logo": "./assets/notedfx-small.svg"
   },
   "extensions": {
     "com.openai": {

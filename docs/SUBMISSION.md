@@ -37,6 +37,12 @@ release.
   folder: the scan's "remove the images and fonts the plugin doesn't need". All ten moved to `docs/listing-images/`,
   outside the plugin; only the four icons the manifests use stay. The push closes the appeal unless this version is
   refused for the same reason.
+- 2026-12-12, Claude: 0.1.1 (1ab7246) was refused for the same reason, so the appeal stays open. The scan let the
+  remaining PNGs (.claude-plugin/icon.png, assets/notedfx.png, assets/notedfx-dark.png) through without a code check,
+  and policy refuses any such image that isn't identical to the live version; nothing is live yet. 0.1.2 ships no PNGs:
+  Claude's `icon` field is gone (Claude Code ignores it, and the listing icon was fixed when the submission was created),
+  and the Codex logo is the SVG mark. The PNGs are kept in `docs/listing-images/icons/`. OpenAI's published 0.1.1 keeps
+  the PNG logos it was uploaded with.
 - 2026-12-02, Claude: plugin bundle v0.1.0 (31a9bbc) submitted, scan passed, publishing requested; waiting for an
   Anthropic reviewer. MCP connector `notedfx` submitted, in review; the reviewer code is in its Additional notes. The
   NotedFx custom connector stays in Parth's claude.ai connectors until both are approved. The bundle lists the server
