@@ -1,7 +1,7 @@
 {
   "name": "notedfx",
   "displayName": "NotedFx",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Your NotedFx trading journal in Claude: review your week, check your prop-firm limits, journal the day and debrief trades from your synced MT5 history. Read and write your journal only; it can't place, change or close a trade.",
   "author": {
     "name": "NotedFx",

@@ -18,11 +18,11 @@ release.
       reviewer and disconnects every AI app connected to the account, which then has to sign in again).
       Reviewer instructions to paste: "Sign in with review@notedfx.com. No email is sent: enter the 6-digit code
       below on the code screen. Choose 'Read and change' access."
-- [x] App screenshots of the demo account, 2880×1800 PNG, in `plugins/notedfx/assets/screenshots/` (OpenAI's
+- [x] App screenshots of the demo account, 2880×1800 PNG, in `docs/listing-images/screenshots/` (OpenAI's
       portal rejects `interface.screenshots` in the Codex manifest, so they're uploaded there by hand): dashboard, prop accounts, a trade, replay, Insights. Made from a local copy of the
       reviewer account, so they show made-up trades only.
 - [x] Screenshots of a real claude.ai conversation with the NotedFx connector on the reviewer account, 1664 px wide
-      PNG, in `plugins/notedfx/assets/conversation/`: a prop-firm limits check (two parts, the trailing floor
+      PNG, in `docs/listing-images/conversation/`: a prop-firm limits check (two parts, the trailing floor
       included), where the money is made and lost by session and symbol (two parts), and saving the takeaways as a
       notebook note (a write).
 - [x] A screen recording (1:43, 1920×1080 MP4, no audio) in `docs/demo/notedfx-demo.mp4`: adding NotedFx as a
@@ -32,6 +32,11 @@ release.
 
 ## Status
 
+- 2026-12-12, Claude: bundle 0.1.1 pushed to end the wait on appeal CASE-C75F7CDE. 3717025 had stopped listing the five
+  app screenshots in the Codex manifest, so they (and the never-referenced conversation images) sat unused in the plugin
+  folder: the scan's "remove the images and fonts the plugin doesn't need". All ten moved to `docs/listing-images/`,
+  outside the plugin; only the four icons the manifests use stay. The push closes the appeal unless this version is
+  refused for the same reason.
 - 2026-12-02, Claude: plugin bundle v0.1.0 (31a9bbc) submitted, scan passed, publishing requested; waiting for an
   Anthropic reviewer. MCP connector `notedfx` submitted, in review; the reviewer code is in its Additional notes. The
   NotedFx custom connector stays in Parth's claude.ai connectors until both are approved. The bundle lists the server
