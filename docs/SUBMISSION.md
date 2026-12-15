@@ -32,6 +32,13 @@ release.
 
 ## Status
 
+- 2026-12-15, both: getting-started rewritten to cover every way to connect (investor password, cTrader sign-in, MT5
+  connector, history file), led by what `check_connector` returns. Claude 0.1.5, Codex 0.1.3. No new tools or
+  permissions. Claude 0.1.4 was already published.
+- 2026-12-15, OpenAI: 0.1.2 approved and **published** (19:14 IST). A rescan the same evening published every changed tool
+  except `list_accounts`: "needs further review". No reason is given; its description had grown to 1,682 characters.
+  Shortened to 810 in NotedFx itself (fa42a23); the next rescan (19:42 IST) had no findings and
+  published it.
 - 2026-12-15: listing text now leads with "your AI keeps your trading journal for you" (Parth's wording, everywhere public).
   Claude 0.1.4 pushed for review; Codex 0.1.2 uploaded to OpenAI's portal as a draft for Parth to submit. No new tools or
   permissions.

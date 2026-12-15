@@ -43,8 +43,8 @@ plugins/notedfx-codex/              Codex plugin: manifest, MCP server, skills, 
 scripts/package-codex.sh            builds the ZIP for platform.openai.com/plugins
 ```
 
-The skills are the same in both plugins, except that the Claude copy of `getting-started` takes its setup steps and
-links from the `check_connector` tool. Change a skill in both folders.
+The skills are the same in both plugins, apart from a word or two in `getting-started`, which takes its ways to connect,
+steps and links from the `check_connector` tool. Change a skill in both folders.
 
 ## License
 

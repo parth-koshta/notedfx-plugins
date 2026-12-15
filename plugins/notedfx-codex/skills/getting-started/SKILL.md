@@ -1,33 +1,38 @@
 ---
 name: getting-started
-description: Connect NotedFx and check that the user's MT5 trades are syncing. Use when the user first installs NotedFx, asks how to set it up or connect MT5, or when another NotedFx request finds no accounts or trades.
+description: Connect a trading account to NotedFx (MetaTrader 5 or cTrader) and check that its trades are syncing. Use when the user first installs NotedFx, asks how to set it up or connect MT5 or cTrader, asks why trades aren't showing, or when another NotedFx request finds no accounts or trades.
 ---
 
 # Getting started with NotedFx
 
-NotedFx is a trading journal that fills itself in from MetaTrader 5 (MT5). A small read-only connector in MT5 sends
-the account's closed deals to NotedFx; this plugin then reads and writes the journal through the `notedfx` MCP server.
+NotedFx is a trading journal that fills itself in from the user's MetaTrader 5 (MT5) or cTrader account. It only reads
+the account. This plugin then reads and writes the journal through the `notedfx` MCP server.
 
 ## Steps
 
-1. Call `get_profile` and `get_sync_status`.
-   - If the tools aren't available or return an auth error, the user hasn't signed in yet. Tell them to connect the
-     NotedFx app/connector in their AI app (they'll be sent to notedfx.com to sign in or create a free account), then
-     try again.
-2. If `get_sync_status` shows no accounts or no deals, MT5 isn't connected yet. Send them to
-   **https://notedfx.com/connect**, which walks through it in a couple of minutes: download the connector, add
-   `https://notedfx.com` to MT5's allowed WebRequest URLs, add the connector as a Service and paste their connector
-   key. Mention that the connector only reads history: it can't place, change or close a trade.
-3. If accounts are syncing, say which ones (from `list_accounts`: name, firm, phase), when each last synced, and how
-   many trades NotedFx holds. If an account hasn't synced for more than a day while the user is trading it, suggest
-   they open MT5 and check the connector service is running.
-4. Offer three things to try next, in the user's words:
+1. Call `check_connector`. It says where the user is, whichever way they connect.
+   - If the tools aren't available or return an auth error, the user hasn't signed in yet. Tell them to connect
+     NotedFx in their AI app (they'll be sent to NotedFx to sign in or create a free account), then try again.
+2. If no account is connected yet:
+   - Say what they'd get in a sentence or two (`what_they_get`), and why their last try failed if `summary` says so.
+   - Ask whether they trade on MT5 or cTrader, unless they've said.
+   - Give them the first entry in `ways` that fits, with the link it returns. The list has the easiest way first. Don't
+     read out every way: offer another only if that one doesn't suit them.
+   - If they only want to look around, give them the sample journal in `just_looking`.
+   - Take them through it one step at a time. When they say it's done, call `check_connector` again.
+3. If they choose the MT5 connector, follow the setup steps `check_connector` returns, in its wording. If MT5's Experts
+   tab shows a message, match it against `problems` and give that fix.
+4. If an account is connected but something is wrong, tell them what `summary` says and the matching entry in
+   `next_steps`. When NotedFx tries again by itself, say when, and don't ask them to do anything.
+5. If accounts are syncing, say which ones (from `list_accounts`: name, firm, phase) and when each last synced. Then
+   offer three things to try next, in the user's words:
    - "Review my trading week"
    - "How much room is left on my prop account today?"
-   - "What's costing me the most money?"
+   - "Journal my trading day"
 
 ## Rules
 
-- Only say what the tools return. Never guess balances, trade counts or sync times.
+- Only say what the tools return. Never guess balances, trade counts, sync times or links.
 - NotedFx and this plugin can't trade. Don't offer to place or manage trades.
-- Never ask the user to paste a connector key or token into the chat.
+- Never ask for a password, connector key or token in the chat. The user types those only on NotedFx's own page or in
+  MT5.
