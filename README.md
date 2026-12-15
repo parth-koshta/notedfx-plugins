@@ -10,7 +10,7 @@ The Claude plugin is in [`plugins/notedfx`](plugins/notedfx) and the Codex plugi
 
 ## Install
 
-You need a free NotedFx account with MT5 connected: [notedfx.com/connect](https://notedfx.com/connect).
+You need a free NotedFx account with MT5 or cTrader connected: [notedfx.com/connect](https://notedfx.com/connect).
 
 **Claude Code**
 
@@ -19,8 +19,8 @@ You need a free NotedFx account with MT5 connected: [notedfx.com/connect](https:
 /plugin install notedfx@notedfx
 ```
 
-**Claude apps (claude.ai, desktop, Cowork):** add NotedFx as a custom connector with the URL
-`https://notedfx.com/api/mcp`, or install the plugin from the directory once it's listed.
+**Claude apps (claude.ai, desktop, Cowork):** find **NotedFx** in the plugin directory, or add it as a custom
+connector with the URL `https://notedfx.com/api/mcp`.
 
 **Codex**
 
