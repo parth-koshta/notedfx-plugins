@@ -9,23 +9,27 @@ Give a clear, numbers-only status of each prop account against the limits the us
 
 ## Steps
 
-1. Call `list_accounts`. For each account it returns name, firm, phase, starting and current balance, whether the
-   connector is live, and its limits with how close it is to each.
-2. Call `get_sync_status`. If an account last synced well before now while the user is trading, warn that the
-   numbers may be stale: NotedFx only knows what MT5 has sent.
-3. If the user asks about today or a specific day, also call `get_prop_rules_day` for that day (the day is the MT5
-   server's trading day, `YYYY-MM-DD`). For a recent run of days, call `get_prop_rules`. Both are NotedFx Pro: on the
-   Free plan they answer "… is part of NotedFx Pro". Then don't retry; `list_accounts` already has today's room on
-   every limit, which is what this check needs.
-4. Reply with one block per account (skip archived ones unless asked):
+1. Call `show_prop_limits`. Where the app can show cards, it puts each prop account's daily loss, max loss and target
+   in the chat, the closest to a limit first. If that tool isn't available, call `list_accounts`: it has each account's
+   limits and how close it is to each.
+2. If the card is shown, don't list its numbers again: say the one thing that matters in a sentence or two. If the app
+   can't show cards, reply with one block per account (skip archived ones unless asked), the closest to a limit first:
    - **Account:** name, firm, phase, balance.
-   - **Daily loss:** limit, used today, room left (money and % of limit).
-   - **Max loss:** floor or limit type (static/trailing), distance from current balance.
-   - **Target:** profit target and how far is left; minimum trading days done vs required.
-   - **Risk cap per trade** if set, and any trade today that went over it.
-   Put the tightest constraint first if one account is near a limit.
-5. If an account has no limits set, say so and point to NotedFx Settings → the account, or offer to set them with
-   `set_account_settings` **only** with values the user gives you. Never invent a firm's rules.
+   - **Daily loss:** limit, used today, room left (money and %).
+   - **Max loss:** where the floor is, static or trailing, and the room left (money and %).
+   - **Target:** how far is left (money and %), and minimum trading days done vs required.
+3. If an account isn't live, its numbers are as of its last sync, not now. Say when that was. `check_connector` says
+   why it isn't syncing.
+4. If the user asks about a past day, call `get_prop_rules_day` (the day is the MT5 server's trading day,
+   `YYYY-MM-DD`); for a recent run of days, `get_prop_rules`. Both are NotedFx Pro: on the Free plan they answer "… is
+   part of NotedFx Pro". Then don't retry.
+5. If a prop account's rules aren't set, say so and offer to set them up:
+   - Call `find_firm_rules` with the account. Pick the program and phase if they're clear; if not, show the choices and
+     ask which is theirs.
+   - Show the rules with their source and the date they were checked. Only after the user says yes, save them with
+     `use_firm_rules`.
+   - If the firm isn't there, use its own site or the user's screenshot, show what you found with its source, and save
+     it with `set_account_settings` after they say yes. Leave a rule you couldn't find unset. Never invent one.
 
 ## Rules
 

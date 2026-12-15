@@ -1,6 +1,6 @@
 {
   "name": "notedfx",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Your AI keeps your trading journal for you: it fills in the day's journal and trade notes beside your synced MT5 or cTrader trades, reviews your week, checks your prop-firm limits and debriefs trades.",
   "author": {
     "name": "NotedFx",
@@ -62,8 +62,8 @@
             {
               "description": "Prop-firm limits check",
               "prompt": "How much room is left on my prop account today?",
-              "tools_triggered": "list_accounts, get_prop_rules",
-              "expected_behavior": "For each prop account (Sample Prop 100k and Demo Capital 50k): room left on today's daily loss limit, distance to the max-loss floor (static on Sample Prop, trailing on Demo Capital) and progress to the profit target."
+              "tools_triggered": "show_prop_limits",
+              "expected_behavior": "Shows a card with each prop account (Sample Prop 100k and Demo Capital 50k): room left on today's daily loss limit, distance to the max-loss floor (static on Sample Prop, trailing on Demo Capital) and progress to the profit target."
             },
             {
               "description": "Find what costs the user money",
@@ -104,7 +104,7 @@
         "commerce_description": "NotedFx's plugin sells nothing and takes no payments: it reads and writes the user's own trading journal."
       },
       "publication": {
-        "release_notes": "Getting started now covers every way to connect: the MT5 investor password, cTrader sign-in, the MT5 connector and a history file, with the easiest first. No new tools or permissions."
+        "release_notes": "Prop limits and the connection status show as cards in the chat. Getting started covers every way to connect: the MT5 investor password, cTrader sign-in, the MT5 connector and a history file, with the easiest first. Your AI can look up your prop firm's published rules and save them once you agree."
       }
     }
   }

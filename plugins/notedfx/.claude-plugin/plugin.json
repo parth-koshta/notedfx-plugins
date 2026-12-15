@@ -1,7 +1,7 @@
 {
   "name": "notedfx",
   "displayName": "NotedFx",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Claude keeps your trading journal for you. Tell it how the day went and it fills in the day's journal, trade notes and ratings beside your real MT5 or cTrader trades. It also reviews your week, checks your prop-firm limits and debriefs trades. It can't place, change or close a trade.",
   "author": {
     "name": "NotedFx",
