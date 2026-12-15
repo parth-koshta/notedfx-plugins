@@ -32,6 +32,9 @@ release.
 
 ## Status
 
+- 2026-12-15: listing text now leads with "your AI keeps your trading journal for you" (Parth's wording, everywhere public).
+  Claude 0.1.4 pushed for review; Codex 0.1.2 uploaded to OpenAI's portal as a draft for Parth to submit. No new tools or
+  permissions.
 - 2026-12-12, Claude: bundle 0.1.1 pushed to end the wait on appeal CASE-C75F7CDE. 3717025 had stopped listing the five
   app screenshots in the Codex manifest, so they (and the never-referenced conversation images) sat unused in the plugin
   folder: the scan's "remove the images and fonts the plugin doesn't need". All ten moved to `docs/listing-images/`,
