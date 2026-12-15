@@ -32,6 +32,11 @@ release.
 
 ## Status
 
+- 2026-12-15 (evening), both: the skills show NotedFx's cards (prop limits, dashboard, trades, a trade, a journal day,
+  patterns, answers, connection) and set a firm's published rules with find_firm_rules / use_firm_rules. Claude 0.1.6,
+  Codex 0.1.4 (replaces the 0.1.3 draft, never submitted). The server has them since 32fcadd; ChatGPT's rescan listed
+  all ten new tools as published with no findings. Cards tried in real Claude and ChatGPT the same evening. Parth said
+  yes to OpenAI's six confirmations for 0.1.4.
 - 2026-12-15, both: getting-started rewritten to cover every way to connect (investor password, cTrader sign-in, MT5
   connector, history file), led by what `check_connector` returns. Claude 0.1.5, Codex 0.1.3. No new tools or
   permissions. Claude 0.1.5 passed its scan and was published the same evening. Codex 0.1.3 is a draft in OpenAI's
