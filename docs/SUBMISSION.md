@@ -92,7 +92,7 @@ Needs a paid Claude plan and a GitHub account with push access to the repo.
 
 Connector copy:
 - Name: `NotedFx`
-- One-liner (≤200): `Your MT5 trading journal: ask about your trades, prop-firm limits and habits, and write your journal from the chat.`
+- One-liner (≤200): `Your AI fills in your trading journal, beside your real MT5 or cTrader trades. Also ask about your trades, prop-firm limits and habits. It can't trade.`
 - Categories: Productivity, Finance
 - Documentation: `https://github.com/parth-koshta/notedfx-plugins#readme`
 - Privacy: `https://notedfx.com/privacy` · Support: `support@notedfx.com`

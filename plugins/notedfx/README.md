@@ -1,7 +1,8 @@
 # NotedFx for Claude
 
-NotedFx is a trading journal that fills itself in from MetaTrader 5. This plugin connects your journal to Claude, so
-you can ask about your own trading in plain words and write your journal without leaving the chat.
+Let Claude keep your trading journal for you. NotedFx brings in your MetaTrader 5 or cTrader trades by
+itself. Tell Claude how the day went, and it fills in the day's journal, trade notes and ratings beside your real
+trades. You can also ask about your own trading in plain words.
 
 It adds the NotedFx MCP server (you sign in with your NotedFx account the first time a tool runs) and six skills:
 

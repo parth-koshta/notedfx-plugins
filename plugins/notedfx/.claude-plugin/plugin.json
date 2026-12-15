@@ -1,8 +1,8 @@
 {
   "name": "notedfx",
   "displayName": "NotedFx",
-  "version": "0.1.3",
-  "description": "Your NotedFx trading journal in Claude: review your week, check your prop-firm limits, journal the day and debrief trades from your synced MT5 history. Read and write your journal only; it can't place, change or close a trade.",
+  "version": "0.1.4",
+  "description": "Claude keeps your trading journal for you. Tell it how the day went and it fills in the day's journal, trade notes and ratings beside your real MT5 or cTrader trades. It also reviews your week, checks your prop-firm limits and debriefs trades. It can't place, change or close a trade.",
   "author": {
     "name": "NotedFx",
     "url": "https://notedfx.com"

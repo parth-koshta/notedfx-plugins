@@ -1,8 +1,8 @@
 # NotedFx for Claude and Codex
 
-[NotedFx](https://notedfx.com) is a trading journal that fills itself in from MetaTrader 5. This plugin connects your
-journal to your AI app, so you can ask about your own trading in plain words and write your journal without leaving
-the chat.
+Let your AI app keep your trading journal for you. [NotedFx](https://notedfx.com) brings in your MetaTrader 5 or cTrader trades by
+itself. Tell your AI app how the day went, and it fills in the day's journal, trade notes and ratings beside your real
+trades. You can also ask about your own trading in plain words.
 
 It adds the NotedFx MCP server (`https://notedfx.com/api/mcp`, sign-in with your NotedFx account) and six skills:
 

@@ -1,7 +1,7 @@
 {
   "name": "notedfx",
-  "version": "0.1.1",
-  "description": "Your NotedFx trading journal: review your week, check your prop-firm limits, journal the day and debrief trades from your synced MT5 history.",
+  "version": "0.1.2",
+  "description": "Your AI keeps your trading journal for you: it fills in the day's journal and trade notes beside your synced MT5 or cTrader trades, reviews your week, checks your prop-firm limits and debriefs trades.",
   "author": {
     "name": "NotedFx",
     "email": "support@notedfx.com",
@@ -24,8 +24,8 @@
   "mcpServers": "./.mcp.json",
   "interface": {
     "displayName": "NotedFx",
-    "shortDescription": "Your MT5 trading journal",
-    "longDescription": "NotedFx is a trading journal that fills itself in from MetaTrader 5. Connect it and ask about your own trading: review the week with R, win rate and rule breaks, see how much room is left on your prop-firm daily and max loss limits, find the sessions, symbols and habits that cost you, debrief a single trade, and write the day's journal or a trade note from what you tell it. It reads and writes your journal only: it can't place, change or close a trade, and it reports your own numbers rather than giving trading advice.",
+    "shortDescription": "AI fills your trading journal",
+    "longDescription": "Let your AI keep your trading journal. NotedFx brings in your MetaTrader 5 or cTrader trades by itself. Tell ChatGPT how your day went, and it writes the day's journal, your trade notes and your ratings for you, beside the real trades. Then ask about your own trading: review the week with R, win rate and rule breaks, see how much room is left on your prop-firm daily and max loss limits, find the sessions, symbols and habits that cost you, and debrief a single trade. To let it write, choose Read and change when you connect. It reads and writes your journal only: it can't place, change or close a trade, and it reports your own numbers rather than giving trading advice.",
     "developerName": "NotedFx",
     "category": "Productivity",
     "capabilities": [
@@ -37,9 +37,9 @@
     "privacyPolicyURL": "https://notedfx.com/privacy",
     "termsOfServiceURL": "https://notedfx.com/terms",
     "defaultPrompt": [
+      "Journal my trading day",
       "Review my trading week",
-      "How much room is left on my prop account today?",
-      "Which session costs me the most?"
+      "How much room is left on my prop account today?"
     ],
     "brandColor": "#4F56E3",
     "brandColorDark": "#8F95FF",
@@ -104,7 +104,7 @@
         "commerce_description": "NotedFx's plugin sells nothing and takes no payments: it reads and writes the user's own trading journal."
       },
       "publication": {
-        "release_notes": "First release: weekly reviews, prop-firm limit checks, leak finding, trade debriefs and daily journaling from your NotedFx (MT5) journal."
+        "release_notes": "Clearer listing: your AI can fill in your trading journal for you, from your synced MT5 or cTrader trades. No new permissions."
       }
     }
   }
