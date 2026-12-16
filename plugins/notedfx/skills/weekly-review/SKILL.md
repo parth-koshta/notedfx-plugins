@@ -35,7 +35,6 @@ Build an honest, short review of one trading week from the user's own NotedFx da
 
 - Speak to the kind of account (`kind` in `list_accounts`): progress to a target and a firm's limits only for a prop
   account; profit on the money paid in and drawdown for the user's own. Call a demo a demo.
-
 - Use only numbers the tools return; say "not enough trades" rather than drawing conclusions from 1–3 trades.
 - Report the user's own results. Don't predict markets, recommend trades, sizes or entries, or give financial advice.
 - Nothing is saved unless the user asks.
