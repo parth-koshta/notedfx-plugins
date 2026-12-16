@@ -32,6 +32,8 @@ release.
 
 ## Status
 
+- 2026-12-16, both (not pushed or uploaded yet): every skill fits the user's own account and a demo as well as a prop
+  account. `prop-firm-check` is now `limits-check`. Claude 0.1.7, Codex 0.1.5. No new tools or permissions.
 - 2026-12-15 (evening), both: the skills show NotedFx's cards (prop limits, dashboard, trades, a trade, a journal day,
   patterns, answers, connection) and set a firm's published rules with find_firm_rules / use_firm_rules. Claude 0.1.6,
   Codex 0.1.4 (replaces the 0.1.3 draft, never submitted). The server has them since 32fcadd; ChatGPT's rescan listed

@@ -10,14 +10,14 @@ It adds the NotedFx MCP server (you sign in with your NotedFx account the first 
 |---|---|
 | `getting-started` | "Set up NotedFx" / "Is my MT5 syncing?" |
 | `weekly-review` | "Review my trading week" |
-| `prop-firm-check` | "How much room is left on my prop account today?" |
+| `limits-check` | "How much can I still lose today?" |
 | `journal-today` | "Journal today" |
 | `trade-debrief` | "Debrief my last gold trade" |
 | `find-leaks` | "What's costing me the most money?" |
 
 ## What it can and can't do
 
-- It reads your NotedFx journal: accounts, trades, reports, insights, prop-firm limits, journal days, notes and replay.
+- It reads your NotedFx journal: accounts, trades, reports, insights, limits (a prop firm's or your own), journal days, notes and replay.
 - With write access it can save what you ask it to: day notes, trade notes and ratings, notebook notes, checklist
   ticks, tag rules and account settings. Deleting anything needs delete access, which you choose when you sign in.
 - It can't place, change or close a trade. NotedFx's MT5 connector only reads your history.

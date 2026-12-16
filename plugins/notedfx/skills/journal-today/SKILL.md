@@ -13,8 +13,9 @@ Help the user write their daily journal from their own words, with the facts fil
 2. Call `show_journal_day` for that day: where the app can show cards, it puts the day's result and the boxes of their
    journal in the chat, under their own names. Don't repeat what it shows. Call `get_journal_day` for the day's trades
    (and instead of the card, if `show_journal_day` isn't available or the app can't show cards: then give a short recap
-   of each trade and the day's net in money, % and R). Call `get_prop_rules_day` too and mention any rule break or daily-limit use. On the Free plan it answers
-   "… is part of NotedFx Pro": skip it, and take today's daily-limit use from `list_accounts` instead.
+   of each trade and the day's net in money, % and R). Its `daily_limits` has the day's loss
+   against each account's daily limit, the firm's or the user's own: mention it if there is one. Call
+   `get_prop_rules_day` for rule breaks. On the Free plan it answers "… is part of NotedFx Pro": then skip it.
 3. If the day already has notes, show them and ask what to change rather than overwriting.
 4. Ask the user, briefly and only for what's missing, about:
    - `draw`: their plan before the session

@@ -11,7 +11,7 @@
     {
       "name": "notedfx",
       "source": "./plugins/notedfx",
-      "description": "Claude fills in your trading journal for you, beside your synced MT5 or cTrader trades. Also weekly reviews, prop-firm limits and trade debriefs."
+      "description": "Claude fills in your trading journal for you, beside your synced MT5 or cTrader trades. Also weekly reviews, limits checks and trade debriefs."
     }
   ]
 }

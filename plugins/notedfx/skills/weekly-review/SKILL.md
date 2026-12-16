@@ -15,7 +15,7 @@ Build an honest, short review of one trading week from the user's own NotedFx da
 2. Call `get_weekly_review` for that week. It returns the week's numbers by day, best and worst trades and rule breaks.
    If `show_dashboard` is available, call it for the same dates (`date_from`, `date_to`) so the week's results show as a
    card where the app can show cards. Don't repeat the card's numbers in words.
-3. For context, call `get_prop_rules` (rule breaks and daily-loss use) and `get_insights` (patterns ranked by impact).
+3. For context, call `get_prop_rules` (rules kept and broken) and `get_insights` (patterns ranked by impact).
    Use `get_report` with a `group` such as `session` or `symbol` only if it adds something the review lacks.
    `get_prop_rules` and `get_insights` are NotedFx Pro: on Free they answer "… is part of NotedFx Pro". Then don't
    retry; take rule breaks from `get_weekly_review` and the costliest pattern from `get_report`, and leave the Pro
@@ -32,6 +32,9 @@ Build an honest, short review of one trading week from the user's own NotedFx da
    added in their own words.
 
 ## Rules
+
+- Speak to the kind of account (`kind` in `list_accounts`): progress to a target and a firm's limits only for a prop
+  account; profit on the money paid in and drawdown for the user's own. Call a demo a demo.
 
 - Use only numbers the tools return; say "not enough trades" rather than drawing conclusions from 1–3 trades.
 - Report the user's own results. Don't predict markets, recommend trades, sizes or entries, or give financial advice.

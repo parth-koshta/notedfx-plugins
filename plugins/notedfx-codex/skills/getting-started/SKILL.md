@@ -24,10 +24,13 @@ the account. This plugin then reads and writes the journal through the `notedfx`
    tab shows a message, match it against `problems` and give that fix.
 4. If an account is connected but something is wrong, tell them what `summary` says and the matching entry in
    `next_steps`. When NotedFx tries again by itself, say when, and don't ask them to do anything.
-5. If accounts are syncing, say which ones (from `list_accounts`: name, firm, phase) and when each last synced. Then
-   offer three things to try next, in the user's words:
+5. If accounts are syncing, say which ones (from `list_accounts`: name and type, with firm and phase for a prop account only)
+   and when each last synced. If `kind_confirmed` is false, ask once whether it's their own money, a prop firm's or a
+   demo, and save the answer as `kind` with `set_account_settings`. Then offer three things to try next, in the user's
+   words:
    - "Review my trading week"
-   - "How much room is left on my prop account today?"
+   - "How much can I still lose today?" (if it has limits: a prop account's, or their own), else "What's costing me the
+     most money?"
    - "Journal my trading day"
 
 ## Rules

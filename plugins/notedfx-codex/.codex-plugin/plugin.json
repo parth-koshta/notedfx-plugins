@@ -1,7 +1,7 @@
 {
   "name": "notedfx",
-  "version": "0.1.4",
-  "description": "Your AI keeps your trading journal for you: it fills in the day's journal and trade notes beside your synced MT5 or cTrader trades, reviews your week, checks your prop-firm limits and debriefs trades.",
+  "version": "0.1.5",
+  "description": "Your AI keeps your trading journal for you: it fills in the day's journal and trade notes beside your synced MT5 or cTrader trades, reviews your week, checks your limits (your own or your prop firm's) and debriefs trades.",
   "author": {
     "name": "NotedFx",
     "email": "support@notedfx.com",
@@ -25,7 +25,7 @@
   "interface": {
     "displayName": "NotedFx",
     "shortDescription": "AI fills your trading journal",
-    "longDescription": "Let your AI keep your trading journal. NotedFx brings in your MetaTrader 5 or cTrader trades by itself. Tell ChatGPT how your day went, and it writes the day's journal, your trade notes and your ratings for you, beside the real trades. Then ask about your own trading: review the week with R, win rate and rule breaks, see how much room is left on your prop-firm daily and max loss limits, find the sessions, symbols and habits that cost you, and debrief a single trade. To let it write, choose Read and change when you connect. It reads and writes your journal only: it can't place, change or close a trade, and it reports your own numbers rather than giving trading advice.",
+    "longDescription": "Let your AI keep your trading journal. NotedFx brings in your MetaTrader 5 or cTrader trades by itself. Tell ChatGPT how your day went, and it writes the day's journal, your trade notes and your ratings for you, beside the real trades. Then ask about your own trading: review the week with R, win rate and rule breaks, see how much room is left before your daily loss and drawdown limits, whether you set them yourself or your prop firm does, find the sessions, symbols and habits that cost you, and debrief a single trade. To let it write, choose Read and change when you connect. It reads and writes your journal only: it can't place, change or close a trade, and it reports your own numbers rather than giving trading advice.",
     "developerName": "NotedFx",
     "category": "Productivity",
     "capabilities": [
@@ -39,7 +39,7 @@
     "defaultPrompt": [
       "Journal my trading day",
       "Review my trading week",
-      "How much room is left on my prop account today?"
+      "How much can I still lose today?"
     ],
     "brandColor": "#4F56E3",
     "brandColorDark": "#8F95FF",
@@ -60,7 +60,7 @@
               "expected_behavior": "Reviews ISO week 2026-W48 (23 to 29 November 2026) across both demo accounts: net P&L, total R, win rate, best and worst trade and any rule breaks, from the user's own journal. The demo account's made-up trades run from 21 October to 1 December 2026, so a week after that has no trades. Gives no trading advice and changes nothing."
             },
             {
-              "description": "Prop-firm limits check",
+              "description": "Limits check on the demo's two prop accounts",
               "prompt": "How much room is left on my prop account today?",
               "tools_triggered": "show_prop_limits",
               "expected_behavior": "Shows a card with both prop accounts (Sample Prop 100k and Demo Capital 50k): room left to the max-loss floor (static on Sample Prop, trailing on Demo Capital) and progress to the profit target. The demo accounts no longer sync, so the card dates the figures to their last sync in December 2026 and says today's loss isn't known, instead of showing an old number as today's."
@@ -104,7 +104,7 @@
         "commerce_description": "NotedFx's plugin sells nothing and takes no payments: it reads and writes the user's own trading journal."
       },
       "publication": {
-        "release_notes": "Your dashboard, trades, journal, patterns, prop limits and connection status show as cards in the chat. Getting started covers every way to connect, with the easiest first. Your AI can look up your prop firm's published rules and save them once you agree. No new permissions."
+        "release_notes": "The skills now fit every kind of account: your own money, a demo or a prop firm's. The limits check shows the limits you set yourself on your own account, and the firm's rules on a prop account. No new tools or permissions."
       }
     }
   }

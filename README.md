@@ -3,7 +3,7 @@
 The official [NotedFx](https://notedfx.com) plugin for **Claude** (Claude Code, Cowork and the Claude apps) and
 **Codex / ChatGPT**. Your AI app keeps your trading journal for you: NotedFx brings in your MetaTrader 5 or cTrader
 trades by itself, you say how the day went, and your AI fills in the journal, trade notes and ratings. It also reviews
-your week, checks your prop-firm limits, finds what costs you money and debriefs trades. It can't place, change or close a trade, and it doesn't give trading advice.
+your week, checks your limits (your own or your prop firm's), finds what costs you money and debriefs trades. It can't place, change or close a trade, and it doesn't give trading advice.
 
 The Claude plugin is in [`plugins/notedfx`](plugins/notedfx) and the Codex plugin in
 [`plugins/notedfx-codex`](plugins/notedfx-codex), each with a README on what it does.
