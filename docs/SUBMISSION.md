@@ -39,7 +39,8 @@ release.
   patterns, answers, connection) and set a firm's published rules with find_firm_rules / use_firm_rules. Claude 0.1.6,
   Codex 0.1.4 (replaces the 0.1.3 draft, never submitted). The server has them since 32fcadd; ChatGPT's rescan listed
   all ten new tools as published with no findings. Cards tried in real Claude and ChatGPT the same evening. Parth said
-  yes to OpenAI's six confirmations for 0.1.4.
+  yes to OpenAI's six confirmations for 0.1.4. Codex 0.1.4 submitted, approved and **published** the same
+  evening. Claude 0.1.6 passed its scan; publishing is requested and waits for an Anthropic reviewer.
 - 2026-12-15, both: getting-started rewritten to cover every way to connect (investor password, cTrader sign-in, MT5
   connector, history file), led by what `check_connector` returns. Claude 0.1.5, Codex 0.1.3. No new tools or
   permissions. Claude 0.1.5 passed its scan and was published the same evening. Codex 0.1.3 is a draft in OpenAI's
