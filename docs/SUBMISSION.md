@@ -34,7 +34,11 @@ release.
 
 - 2026-12-16, both: every skill fits the user's own account and a demo as well as a prop
   account. `prop-firm-check` is now `limits-check`. The server side is live since
-  aadde51. Claude 0.1.6 passed its scan but was never published: 0.1.7 replaces it. Codex 0.1.4 is published. Claude 0.1.7, Codex 0.1.5. No new tools or permissions.
+  aadde51. Claude 0.1.6 passed its scan but was never published: 0.1.7 replaces it. Codex 0.1.4 is published.
+  Claude 0.1.7 passed its scan and is **published** (07:50 IST). Codex 0.1.5 submitted 08:20 IST, approved within
+  minutes and **published**. A trap found on the way: OpenAI saves one copy of the server's `instructions`, read as
+  the reviewer, and shows it to every user, so they must never hold anything about one user (fixed in NotedFx e65dde4).
+  A change to them needs a Rescan, like the tools. Claude 0.1.7, Codex 0.1.5. No new tools or permissions.
 - 2026-12-15 (evening), both: the skills show NotedFx's cards (prop limits, dashboard, trades, a trade, a journal day,
   patterns, answers, connection) and set a firm's published rules with find_firm_rules / use_firm_rules. Claude 0.1.6,
   Codex 0.1.4 (replaces the 0.1.3 draft, never submitted). The server has them since 32fcadd; ChatGPT's rescan listed
