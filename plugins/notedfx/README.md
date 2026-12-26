@@ -1,6 +1,6 @@
 # NotedFx for Claude
 
-Let Claude keep your trading journal for you. NotedFx brings in your MetaTrader 5 or cTrader trades by
+Let Claude keep your trading journal for you. NotedFx brings in your MetaTrader 5, MetaTrader 4, cTrader or Match-Trader trades by
 itself. Tell Claude how the day went, and it fills in the day's journal, trade notes and ratings beside your real
 trades. You can also ask about your own trading in plain words.
 

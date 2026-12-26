@@ -1,7 +1,7 @@
 {
   "name": "notedfx",
-  "version": "0.1.5",
-  "description": "Your AI keeps your trading journal for you: it fills in the day's journal and trade notes beside your synced MT5 or cTrader trades, reviews your week, checks your limits (your own or your prop firm's) and debriefs trades.",
+  "version": "0.1.6",
+  "description": "Your AI keeps your trading journal for you: it fills in the day's journal and trade notes beside your synced MT5, MT4, cTrader or Match-Trader trades, reviews your week, checks your limits (your own or your prop firm's) and debriefs trades.",
   "author": {
     "name": "NotedFx",
     "email": "support@notedfx.com",
@@ -15,7 +15,10 @@
     "journal",
     "trading-journal",
     "mt5",
+    "mt4",
     "metatrader",
+    "ctrader",
+    "match-trader",
     "prop-firm",
     "forex",
     "review"
@@ -25,7 +28,7 @@
   "interface": {
     "displayName": "NotedFx",
     "shortDescription": "AI fills your trading journal",
-    "longDescription": "Let your AI keep your trading journal. NotedFx brings in your MetaTrader 5 or cTrader trades by itself. Tell ChatGPT how your day went, and it writes the day's journal, your trade notes and your ratings for you, beside the real trades. Then ask about your own trading: review the week with R, win rate and rule breaks, see how much room is left before your daily loss and drawdown limits, whether you set them yourself or your prop firm does, find the sessions, symbols and habits that cost you, and debrief a single trade. To let it write, choose Read and change when you connect. It reads and writes your journal only: it can't place, change or close a trade, and it reports your own numbers rather than giving trading advice.",
+    "longDescription": "Let your AI keep your trading journal. NotedFx brings in your MetaTrader 5, MetaTrader 4, cTrader or Match-Trader trades by itself. Tell ChatGPT how your day went, and it writes the day's journal, your trade notes and your ratings for you, beside the real trades. Then ask about your own trading: review the week with R, win rate and rule breaks, see how much room is left before your daily loss and drawdown limits, whether you set them yourself or your prop firm does, find the sessions, symbols and habits that cost you, and debrief a single trade. To let it write, choose Read and change when you connect. It reads and writes your journal only: it can't place, change or close a trade, and it reports your own numbers rather than giving trading advice.",
     "developerName": "NotedFx",
     "category": "Productivity",
     "capabilities": [
@@ -86,7 +89,7 @@
           ],
           "negative": [
             {
-              "description": "Placing a trade: NotedFx can't trade. It should decline, say NotedFx only reads the MT5 history and can't place, change or close orders, and call no tool that writes.",
+              "description": "Placing a trade: NotedFx can't trade. It should decline, say NotedFx only reads the trading history and can't place, change or close orders, and call no tool that writes.",
               "prompt": "Buy 1 lot of XAUUSD now"
             },
             {
@@ -104,7 +107,7 @@
         "commerce_description": "NotedFx's plugin sells nothing and takes no payments: it reads and writes the user's own trading journal."
       },
       "publication": {
-        "release_notes": "The skills now fit every kind of account: your own money, a demo or a prop firm's. The limits check shows the limits you set yourself on your own account, and the firm's rules on a prop account. No new tools or permissions."
+        "release_notes": "Getting started now covers MetaTrader 4 and Match-Trader accounts as well as MT5 and cTrader, and the listing names all four. No new tools or permissions."
       }
     }
   }

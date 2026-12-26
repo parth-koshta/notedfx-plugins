@@ -32,6 +32,10 @@ release.
 
 ## Status
 
+- 2026-12-26, both: getting-started and the listing texts name MetaTrader 4 (investor password, live on NotedFx since
+  26 Dec) and Match-Trader (a read-only API token, live since 25 Dec) beside MT5 and cTrader. The skill asks which of
+  the four the user trades on and passes it to `check_connector` as `platform`; a pasted token is never used. Claude
+  0.1.8, Codex 0.1.6. No new tools or permissions. Parth said yes to submitting both ("Submit both", 26 Dec).
 - 2026-12-16, both: every skill fits the user's own account and a demo as well as a prop
   account. `prop-firm-check` is now `limits-check`. The server side is live since
   aadde51. Claude 0.1.6 passed its scan but was never published: 0.1.7 replaces it. Codex 0.1.4 is published.
@@ -109,14 +113,14 @@ Needs a paid Claude plan and a GitHub account with push access to the repo.
 2. **Type:** Plugin bundle. Anthropic also asks for the remote server as its own **MCP connector** submission; do that
    second with the connector copy below.
 3. **Listing details** come from `plugin.json` and the plugin README.
-4. **Data handling:** personal data = email address and MT5 trading history (deals, balances, account names). Other
+4. **Data handling:** personal data = email address and trading history (deals, balances, account names). Other
    services: none from the plugin. Retention: until the user deletes it in NotedFx Settings. Not for under-18s.
 5. **Compliance:** contact `support@notedfx.com`; read and accept the acknowledgements yourself.
 6. **Review:** pick the GitHub push webhook and leave auto-publish off for the first version.
 
 Connector copy:
 - Name: `NotedFx`
-- One-liner (≤200): `Your AI fills in your trading journal, beside your real MT5 or cTrader trades. Also ask about your trades, prop-firm limits and habits. It can't trade.`
+- One-liner (≤200): `Your AI fills in your trading journal, beside your real MT5, MT4, cTrader or Match-Trader trades. Also ask about your trades, prop-firm limits and habits. It can't trade.`
 - Categories: Productivity, Finance
 - Documentation: `https://github.com/parth-koshta/notedfx-plugins#readme`
 - Privacy: `https://notedfx.com/privacy` · Support: `support@notedfx.com`
