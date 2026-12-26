@@ -36,6 +36,16 @@ release.
   26 Dec) and Match-Trader (a read-only API token, live since 25 Dec) beside MT5 and cTrader. The skill asks which of
   the four the user trades on and passes it to `check_connector` as `platform`; a pasted token is never used. Claude
   0.1.8, Codex 0.1.6. No new tools or permissions. Parth said yes to submitting both ("Submit both", 26 Dec).
+  **Claude 0.1.8 is live** (cb2c0b1): pushed 26 Dec, Submit latest version, scan and directory-policy check passed in
+  about 3 minutes ("Scan passed, with directory policy warnings", as for 0.1.7), Publish update, "Live now v0.1.8".
+  The icon upload of 25 Dec still says "Waiting for review". **Codex 0.1.6 is in OpenAI's review:** ZIP uploaded, no
+  metadata findings, all six skills "Checks passed" (only getting-started was re-checked, about 3 minutes), submitted
+  with the six confirmations ticked on Parth's "Submit both" and a note that it is a text-only update. Publish it in
+  the portal once it says Approved; 0.1.5 stays live until then.
+  The portal's estimate is "Estimated review completion: Dec 27, 2026". Parth, 26 Dec: "Publish when approved
+  everywhere"; a one-time scheduled task (`notedfx-publish-codex-0-1-6`, 27 Dec 20:00 IST) checks the portal and
+  publishes 0.1.6 if it is approved. Claude's connector listing (not the plugin) still has an edit with Anthropic's
+  reviewer; nothing to publish there.
 - 2026-12-16, both: every skill fits the user's own account and a demo as well as a prop
   account. `prop-firm-check` is now `limits-check`. The server side is live since
   aadde51. Claude 0.1.6 passed its scan but was never published: 0.1.7 replaces it. Codex 0.1.4 is published.
