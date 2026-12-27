@@ -1,12 +1,12 @@
 ---
 name: getting-started
-description: Connect a trading account to NotedFx (MetaTrader 5, MetaTrader 4, cTrader or Match-Trader) and check that its trades are syncing. Use when the user first adds NotedFx, asks how to set it up or connect MT5, MT4, cTrader or Match-Trader, asks why trades aren't showing, or when another NotedFx request finds no accounts or trades.
+description: Connect a trading account to NotedFx (MetaTrader 5, MetaTrader 4, cTrader, Match-Trader or TradeLocker) and check that its trades are syncing. Use when the user first adds NotedFx, asks how to set it up or connect MT5, MT4, cTrader, Match-Trader or TradeLocker, asks why trades aren't showing, or when another NotedFx request finds no accounts or trades.
 ---
 
 # Getting started with NotedFx
 
-NotedFx is a trading journal that fills itself in from the user's MetaTrader 5 (MT5), MetaTrader 4 (MT4), cTrader or
-Match-Trader account. It only reads the account. This plugin then reads and writes the journal through the `notedfx` MCP server.
+NotedFx is a trading journal that fills itself in from the user's MetaTrader 5 (MT5), MetaTrader 4 (MT4), cTrader,
+Match-Trader or TradeLocker account. It only reads the account. This plugin then reads and writes the journal through the `notedfx` MCP server.
 
 ## Steps
 
@@ -15,12 +15,14 @@ Match-Trader account. It only reads the account. This plugin then reads and writ
      NotedFx in Claude (they'll be sent to NotedFx to sign in or create a free account), then try again.
 2. If no account is connected yet:
    - Say what they'd get in a sentence or two (`what_they_get`), and why their last try failed if `summary` says so.
-   - Ask whether they trade on MT5, MT4, cTrader or Match-Trader, unless they've said. Pass their answer to
+   - Ask whether they trade on MT5, MT4, cTrader, Match-Trader or TradeLocker, unless they've said. Pass their answer to
      `check_connector` as `platform`.
    - Give them the first entry in `ways` that fits, with the link it returns. The list has the easiest way first. Don't
      read out every way: offer another only if that one doesn't suit them.
    - On Match-Trader the way is a read-only API token. They create it in Match-Trader's API Access view and paste it
      on the NotedFx page the link opens, never in this chat.
+   - On TradeLocker, give them the way `check_connector` returns, in its wording. Whatever it asks them to enter,
+     they enter on NotedFx's own page, never in this chat.
    - If they only want to look around, give them the sample journal in `just_looking`.
    - Take them through it one step at a time. When they say it's done, call `check_connector` again.
 3. If they choose the MT5 connector, follow the setup steps `check_connector` returns, in its wording. If MT5's Experts

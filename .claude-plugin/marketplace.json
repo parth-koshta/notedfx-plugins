@@ -11,7 +11,7 @@
     {
       "name": "notedfx",
       "source": "./plugins/notedfx",
-      "description": "Claude fills in your trading journal for you, beside your synced MT5, MT4, cTrader or Match-Trader trades. Also weekly reviews, limits checks and trade debriefs."
+      "description": "Claude fills in your trading journal for you, beside your synced MT5, MT4, cTrader, Match-Trader or TradeLocker trades. Also weekly reviews, limits checks and trade debriefs."
     }
   ]
 }

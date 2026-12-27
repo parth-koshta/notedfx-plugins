@@ -32,6 +32,13 @@ release.
 
 ## Status
 
+- 2026-12-27, both: getting-started and the listing texts name TradeLocker beside MT5, MT4, cTrader and Match-Trader
+  (live on NotedFx since 27 Dec; Parth's HeroFX demo synced on live the same day, and he said "Name it publicly").
+  The skill asks which of the five the user trades on and passes it to `check_connector` as `platform`. For
+  TradeLocker it gives the way `check_connector` returns, in its wording: the skill itself names no page and no
+  sign-in detail, and nothing is ever entered in the chat. Claude 0.1.9, Codex 0.1.7. No new tools or permissions.
+  Codex 0.1.7 can be uploaded only once 0.1.6 has left OpenAI's review, and OpenAI's six confirmations need Parth's
+  yes again.
 - 2026-12-26, both: getting-started and the listing texts name MetaTrader 4 (investor password, live on NotedFx since
   26 Dec) and Match-Trader (a read-only API token, live since 25 Dec) beside MT5 and cTrader. The skill asks which of
   the four the user trades on and passes it to `check_connector` as `platform`; a pasted token is never used. Claude
@@ -130,7 +137,7 @@ Needs a paid Claude plan and a GitHub account with push access to the repo.
 
 Connector copy:
 - Name: `NotedFx`
-- One-liner (≤200): `Your AI fills in your trading journal, beside your real MT5, MT4, cTrader or Match-Trader trades. Also ask about your trades, prop-firm limits and habits. It can't trade.`
+- One-liner (≤200): `Your AI fills in your trading journal, beside your real MT5, MT4, cTrader, Match-Trader or TradeLocker trades. Also ask about your trades, prop-firm limits and habits. It can't trade.`
 - Categories: Productivity, Finance
 - Documentation: `https://github.com/parth-koshta/notedfx-plugins#readme`
 - Privacy: `https://notedfx.com/privacy` · Support: `support@notedfx.com`
